@@ -140,7 +140,7 @@ function App() {
     <div className="site-shell">
       <header className="nav">
         <a className="brand" href="#top" aria-label="Deyl portfolio home">
-          <img className="brand-mark" src="/assets/brand-mark.png" alt="" />
+          <img className="brand-mark" src="/assets/brand-mark.svg" alt="" />
           <span>DEYL</span>
         </a>
         <nav aria-label="Main navigation">
@@ -231,7 +231,7 @@ function App() {
       </main>
 
       <footer>
-        <a className="brand footer-brand" href="#top"><img className="brand-mark" src="/assets/brand-mark.png" alt="" /><span>DEYL</span></a>
+        <a className="brand footer-brand" href="#top"><img className="brand-mark" src="/assets/brand-mark.svg" alt="" /><span>DEYL</span></a>
         <p>Designed with a curious heart.</p>
         <a href="mailto:hello@deyl.design">hello@deyl.design</a>
       </footer>
